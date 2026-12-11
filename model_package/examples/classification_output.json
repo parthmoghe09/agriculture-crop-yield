@@ -1,0 +1,266 @@
+{
+  "logistic_regression": {
+    "model_id": "logistic_regression",
+    "outcome": "classification",
+    "predictions": [
+      "Medium",
+      "Medium",
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "classes": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "probabilities": [
+      {
+        "High": 0.004789,
+        "Low": 0.329572,
+        "Medium": 0.66564
+      },
+      {
+        "High": 0.079363,
+        "Low": 0.034698,
+        "Medium": 0.885939
+      },
+      {
+        "High": 0.997918,
+        "Low": 0.0,
+        "Medium": 0.002082
+      },
+      {
+        "High": 0.0,
+        "Low": 0.99015,
+        "Medium": 0.00985
+      },
+      {
+        "High": 0.006673,
+        "Low": 0.2656,
+        "Medium": 0.727726
+      }
+    ],
+    "warnings": []
+  },
+  "logistic_regression_pca": {
+    "model_id": "logistic_regression_pca",
+    "outcome": "classification",
+    "predictions": [
+      "Medium",
+      "Medium",
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "classes": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "probabilities": [
+      {
+        "High": 0.008845,
+        "Low": 0.371321,
+        "Medium": 0.619834
+      },
+      {
+        "High": 0.174238,
+        "Low": 0.030569,
+        "Medium": 0.795193
+      },
+      {
+        "High": 0.99328,
+        "Low": 0.0,
+        "Medium": 0.006719
+      },
+      {
+        "High": 5e-06,
+        "Low": 0.977018,
+        "Medium": 0.022978
+      },
+      {
+        "High": 0.020549,
+        "Low": 0.223454,
+        "Medium": 0.755997
+      }
+    ],
+    "warnings": []
+  },
+  "knn_classification": {
+    "model_id": "knn_classification",
+    "outcome": "classification",
+    "predictions": [
+      "Medium",
+      "Medium",
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "classes": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "probabilities": [
+      {
+        "High": 0.201876,
+        "Low": 0.269647,
+        "Medium": 0.528477
+      },
+      {
+        "High": 0.128027,
+        "Low": 0.097377,
+        "Medium": 0.774596
+      },
+      {
+        "High": 0.867975,
+        "Low": 0.0,
+        "Medium": 0.132025
+      },
+      {
+        "High": 0.0,
+        "Low": 0.719337,
+        "Medium": 0.280663
+      },
+      {
+        "High": 0.164824,
+        "Low": 0.404191,
+        "Medium": 0.430985
+      }
+    ],
+    "warnings": []
+  },
+  "svm_classification": {
+    "model_id": "svm_classification",
+    "outcome": "classification",
+    "predictions": [
+      "Medium",
+      "Medium",
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "classes": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "probabilities": [
+      {
+        "High": 0.00681,
+        "Low": 0.401773,
+        "Medium": 0.591417
+      },
+      {
+        "High": 0.064486,
+        "Low": 0.015132,
+        "Medium": 0.920382
+      },
+      {
+        "High": 0.997278,
+        "Low": 4e-06,
+        "Medium": 0.002718
+      },
+      {
+        "High": 0.000157,
+        "Low": 0.985884,
+        "Medium": 0.01396
+      },
+      {
+        "High": 0.008454,
+        "Low": 0.419181,
+        "Medium": 0.572365
+      }
+    ],
+    "warnings": []
+  },
+  "gaussian_nb": {
+    "model_id": "gaussian_nb",
+    "outcome": "classification",
+    "predictions": [
+      "Medium",
+      "Medium",
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "classes": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "probabilities": [
+      {
+        "High": 0.257713,
+        "Low": 0.118935,
+        "Medium": 0.623352
+      },
+      {
+        "High": 0.455571,
+        "Low": 0.015533,
+        "Medium": 0.528896
+      },
+      {
+        "High": 0.843097,
+        "Low": 0.0012,
+        "Medium": 0.155704
+      },
+      {
+        "High": 0.00085,
+        "Low": 0.800718,
+        "Medium": 0.198432
+      },
+      {
+        "High": 0.09974,
+        "Low": 0.350113,
+        "Medium": 0.550147
+      }
+    ],
+    "warnings": []
+  },
+  "decision_tree": {
+    "model_id": "decision_tree",
+    "outcome": "classification",
+    "predictions": [
+      "Medium",
+      "Medium",
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "classes": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "probabilities": [
+      {
+        "High": 0.007645,
+        "Low": 0.286664,
+        "Medium": 0.705691
+      },
+      {
+        "High": 0.092346,
+        "Low": 0.064757,
+        "Medium": 0.842897
+      },
+      {
+        "High": 0.999396,
+        "Low": 0.0,
+        "Medium": 0.000604
+      },
+      {
+        "High": 0.0,
+        "Low": 0.986667,
+        "Medium": 0.013333
+      },
+      {
+        "High": 0.004379,
+        "Low": 0.296693,
+        "Medium": 0.698928
+      }
+    ],
+    "warnings": []
+  }
+}

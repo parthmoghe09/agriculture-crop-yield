@@ -1,0 +1,14 @@
+{
+  "kmeans": {
+    "model_id": "kmeans",
+    "outcome": "clustering",
+    "cluster_ids": [
+      2,
+      1,
+      2,
+      5,
+      1
+    ],
+    "warnings": []
+  }
+}

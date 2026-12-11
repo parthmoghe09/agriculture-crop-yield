@@ -1,0 +1,432 @@
+{
+  "runtime": "onnxruntime-web",
+  "n_test_records": 5,
+  "models": {
+    "linear_regression": {
+      "model_id": "linear_regression",
+      "outcome": "regression",
+      "onnx_file": "linear_regression.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "variable": {
+          "type": "float32",
+          "dims": [
+            5,
+            1
+          ],
+          "data": [
+            4.047939300537109,
+            4.763869285583496,
+            7.194731712341309,
+            2.5546936988830566,
+            4.120184898376465
+          ]
+        }
+      },
+      "error": null
+    },
+    "polynomial_regression": {
+      "model_id": "polynomial_regression",
+      "outcome": "regression",
+      "onnx_file": "polynomial_regression.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "variable": {
+          "type": "float32",
+          "dims": [
+            5,
+            1
+          ],
+          "data": [
+            4.047939300537109,
+            4.763869285583496,
+            7.194731712341309,
+            2.5546936988830566,
+            4.120184898376465
+          ]
+        }
+      },
+      "error": null
+    },
+    "svr": {
+      "model_id": "svr",
+      "outcome": "regression",
+      "onnx_file": "svr.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "variable": {
+          "type": "float32",
+          "dims": [
+            5,
+            1
+          ],
+          "data": [
+            4.078792572021484,
+            4.750311851501465,
+            7.2392497062683105,
+            2.6659154891967773,
+            4.124576568603516
+          ]
+        }
+      },
+      "error": null
+    },
+    "logistic_regression": {
+      "model_id": "logistic_regression",
+      "outcome": "classification",
+      "onnx_file": "logistic_regression.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "label": {
+          "type": "string",
+          "dims": [
+            5
+          ],
+          "data": [
+            "Medium",
+            "Medium",
+            "High",
+            "Low",
+            "Medium"
+          ]
+        },
+        "probabilities": {
+          "type": "float32",
+          "dims": [
+            5,
+            3
+          ],
+          "data": [
+            0.004788504447788,
+            0.3295718729496002,
+            0.6656396389007568,
+            0.07936335355043411,
+            0.034697625786066055,
+            0.8859390616416931,
+            0.9979175925254822,
+            1.5175498191410952e-8,
+            0.002082465449348092,
+            3.511619013352174e-7,
+            0.9901497960090637,
+            0.009849848225712776,
+            0.006673094350844622,
+            0.26560044288635254,
+            0.7277264595031738
+          ]
+        }
+      },
+      "error": null
+    },
+    "logistic_regression_pca": {
+      "model_id": "logistic_regression_pca",
+      "outcome": "classification",
+      "onnx_file": "logistic_regression_pca.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "label": {
+          "type": "string",
+          "dims": [
+            5
+          ],
+          "data": [
+            "Medium",
+            "Medium",
+            "High",
+            "Low",
+            "Medium"
+          ]
+        },
+        "probabilities": {
+          "type": "float32",
+          "dims": [
+            5,
+            3
+          ],
+          "data": [
+            0.008844762109220028,
+            0.3713207244873047,
+            0.6198345422744751,
+            0.1742381453514099,
+            0.030568914487957954,
+            0.7951929569244385,
+            0.9932803511619568,
+            3.679576536796958e-7,
+            0.006719300523400307,
+            0.00000469546557724243,
+            0.9770176410675049,
+            0.022977592423558235,
+            0.020549004897475243,
+            0.22345378994941711,
+            0.7559971809387207
+          ]
+        }
+      },
+      "error": null
+    },
+    "knn_classification": {
+      "model_id": "knn_classification",
+      "outcome": "classification",
+      "onnx_file": "knn_classification.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "label": {
+          "type": "string",
+          "dims": [
+            5
+          ],
+          "data": [
+            "Medium",
+            "Medium",
+            "High",
+            "Low",
+            "Medium"
+          ]
+        },
+        "probabilities": {
+          "type": "float32",
+          "dims": [
+            5,
+            3
+          ],
+          "data": [
+            0.2380952388048172,
+            0.2857142984867096,
+            0.4761904776096344,
+            0.1428571492433548,
+            0.095238097012043,
+            0.761904776096344,
+            0.8571428656578064,
+            0,
+            0.1428571492433548,
+            0,
+            0.7142857313156128,
+            0.2857142984867096,
+            0.190476194024086,
+            0.3333333432674408,
+            0.4761904776096344
+          ]
+        }
+      },
+      "error": null
+    },
+    "svm_classification": {
+      "model_id": "svm_classification",
+      "outcome": "classification",
+      "onnx_file": "svm_classification.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "label": {
+          "type": "string",
+          "dims": [
+            5
+          ],
+          "data": [
+            "Medium",
+            "Medium",
+            "High",
+            "Low",
+            "Medium"
+          ]
+        },
+        "probabilities": {
+          "type": "float32",
+          "dims": [
+            5,
+            3
+          ],
+          "data": [
+            0.006809624377638102,
+            0.40177297592163086,
+            0.5914173722267151,
+            0.06448624283075333,
+            0.01513193640857935,
+            0.9203817844390869,
+            0.9972778558731079,
+            0.000003704653636305011,
+            0.002718357602134347,
+            0.0001566780119901523,
+            0.9858836531639099,
+            0.013959741219878197,
+            0.008454198949038982,
+            0.41918066143989563,
+            0.5723651051521301
+          ]
+        }
+      },
+      "error": null
+    },
+    "gaussian_nb": {
+      "model_id": "gaussian_nb",
+      "outcome": "classification",
+      "onnx_file": "gaussian_nb.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "label": {
+          "type": "string",
+          "dims": [
+            5
+          ],
+          "data": [
+            "Medium",
+            "Medium",
+            "High",
+            "Low",
+            "Medium"
+          ]
+        },
+        "probabilities": {
+          "type": "float32",
+          "dims": [
+            5,
+            3
+          ],
+          "data": [
+            0.25771284103393555,
+            0.11893466860055923,
+            0.6233526468276978,
+            0.45557069778442383,
+            0.015533270314335823,
+            0.5288957953453064,
+            0.843096137046814,
+            0.0011995038948953152,
+            0.15570400655269623,
+            0.0008497510571032763,
+            0.8007174730300903,
+            0.19843241572380066,
+            0.09973974525928497,
+            0.3501129150390625,
+            0.5501477122306824
+          ]
+        }
+      },
+      "error": null
+    },
+    "decision_tree": {
+      "model_id": "decision_tree",
+      "outcome": "classification",
+      "onnx_file": "decision_tree.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "label": {
+          "type": "string",
+          "dims": [
+            5
+          ],
+          "data": [
+            "Medium",
+            "Medium",
+            "High",
+            "Low",
+            "Medium"
+          ]
+        },
+        "probabilities": {
+          "type": "float32",
+          "dims": [
+            5,
+            3
+          ],
+          "data": [
+            0.007645260076969862,
+            0.2866640090942383,
+            0.7056907415390015,
+            0.09234640002250671,
+            0.064756840467453,
+            0.8428967595100403,
+            0.9993960857391357,
+            0,
+            0.000603916822001338,
+            0,
+            0.9866666793823242,
+            0.013333333656191826,
+            0.0043786801397800446,
+            0.296693354845047,
+            0.6989279985427856
+          ]
+        }
+      },
+      "error": null
+    },
+    "kmeans": {
+      "model_id": "kmeans",
+      "outcome": "clustering",
+      "onnx_file": "kmeans.onnx",
+      "browser_compatible": true,
+      "loaded": true,
+      "inference_succeeded": true,
+      "outputs": {
+        "label": {
+          "type": "int64",
+          "dims": [
+            5
+          ],
+          "data": [
+            2,
+            1,
+            2,
+            5,
+            1
+          ]
+        },
+        "scores": {
+          "type": "float32",
+          "dims": [
+            5,
+            6
+          ],
+          "data": [
+            2.678865909576416,
+            2.458390474319458,
+            1.9527233839035034,
+            2.6515073776245117,
+            3.0591306686401367,
+            2.4798316955566406,
+            3.5745463371276855,
+            2.0260162353515625,
+            2.752769708633423,
+            2.5160584449768066,
+            3.0435123443603516,
+            3.2478384971618652,
+            2.856717824935913,
+            3.0225236415863037,
+            1.9388688802719116,
+            3.0425801277160645,
+            3.6694157123565674,
+            2.8273141384124756,
+            3.393444299697876,
+            2.7854788303375244,
+            3.395498752593994,
+            3.8014183044433594,
+            2.773224115371704,
+            2.1904196739196777,
+            3.804830312728882,
+            2.1378581523895264,
+            3.410670518875122,
+            3.2453396320343018,
+            2.7120490074157715,
+            2.919074296951294
+          ]
+        }
+      },
+      "error": null
+    }
+  }
+}

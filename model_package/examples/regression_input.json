@@ -1,0 +1,59 @@
+{
+  "records": [
+    {
+      "Rainfall_mm": 714.8544,
+      "Temperature_Celsius": 23.8759,
+      "Days_to_Harvest": 120.0,
+      "Fertilizer_Used": false,
+      "Irrigation_Used": false,
+      "Region": "West",
+      "Soil_Type": "Silt",
+      "Crop": "Cotton",
+      "Weather_Condition": "Sunny"
+    },
+    {
+      "Rainfall_mm": 860.6047,
+      "Temperature_Celsius": 23.0709,
+      "Days_to_Harvest": 78.0,
+      "Fertilizer_Used": false,
+      "Irrigation_Used": false,
+      "Region": "North",
+      "Soil_Type": "Chalky",
+      "Crop": "Cotton",
+      "Weather_Condition": "Rainy"
+    },
+    {
+      "Rainfall_mm": 802.082,
+      "Temperature_Celsius": 24.0201,
+      "Days_to_Harvest": 140.0,
+      "Fertilizer_Used": true,
+      "Irrigation_Used": true,
+      "Region": "North",
+      "Soil_Type": "Sandy",
+      "Crop": "Barley",
+      "Weather_Condition": "Rainy"
+    },
+    {
+      "Rainfall_mm": 203.6169,
+      "Temperature_Celsius": 16.8952,
+      "Days_to_Harvest": 96.0,
+      "Fertilizer_Used": false,
+      "Irrigation_Used": true,
+      "Region": "West",
+      "Soil_Type": "Chalky",
+      "Crop": "Cotton",
+      "Weather_Condition": "Sunny"
+    },
+    {
+      "Rainfall_mm": 510.5281,
+      "Temperature_Celsius": 18.4029,
+      "Days_to_Harvest": 65.0,
+      "Fertilizer_Used": false,
+      "Irrigation_Used": true,
+      "Region": "East",
+      "Soil_Type": "Silt",
+      "Crop": "Rice",
+      "Weather_Condition": "Cloudy"
+    }
+  ]
+}

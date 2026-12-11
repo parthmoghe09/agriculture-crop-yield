@@ -1,0 +1,795 @@
+{
+  "regression": {
+    "linear_regression": {
+      "mae": 0.399554,
+      "mse": 0.250777,
+      "rmse": 0.500776,
+      "r2": 0.913014,
+      "mape_filtered_pct": 10.5232,
+      "mape_note": "Raw MAPE is unsuitable for observations with zero/near-zero or negative yields (231 negative yields exist in dataset). Reported MAPE is computed on |y_true| >= 0.5 (199542/200000 samples).",
+      "training_time_sec": 2.6941,
+      "inference_time_sec": 0.325,
+      "train_samples_used": 800000
+    },
+    "polynomial_regression": {
+      "mae": 0.399554,
+      "mse": 0.250777,
+      "rmse": 0.500776,
+      "r2": 0.913014,
+      "mape_filtered_pct": 10.5232,
+      "mape_note": "Raw MAPE is unsuitable for observations with zero/near-zero or negative yields (231 negative yields exist in dataset). Reported MAPE is computed on |y_true| >= 0.5 (199542/200000 samples).",
+      "selected_degree": 1,
+      "cv_results": [
+        {
+          "degree": 1,
+          "cv_rmse": 0.5005462136168619,
+          "cv_mae": 0.3994765965483844,
+          "cv_r2": 0.9132824365132116
+        },
+        {
+          "degree": 2,
+          "cv_rmse": 0.5005837729380671,
+          "cv_mae": 0.39950795498637587,
+          "cv_r2": 0.9132694670146203
+        },
+        {
+          "degree": 3,
+          "cv_rmse": 0.5005762181651531,
+          "cv_mae": 0.3995095774272775,
+          "cv_r2": 0.9132720956262087
+        },
+        {
+          "degree": 4,
+          "cv_rmse": 0.5006322786811644,
+          "cv_mae": 0.39955849868093196,
+          "cv_r2": 0.9132525791955938
+        }
+      ],
+      "training_time_sec": 1.5913,
+      "inference_time_sec": 0.2418,
+      "train_samples_used": 800000
+    },
+    "svr": {
+      "mae": 0.404441,
+      "mse": 0.256852,
+      "rmse": 0.506806,
+      "r2": 0.910906,
+      "mape_filtered_pct": 10.6914,
+      "mape_note": "Raw MAPE is unsuitable for observations with zero/near-zero or negative yields (231 negative yields exist in dataset). Reported MAPE is computed on |y_true| >= 0.5 (199542/200000 samples).",
+      "selected_params": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "epsilon": 0.2,
+        "gamma": "auto"
+      },
+      "cv_results": [
+        {
+          "C": 1.0,
+          "epsilon": 0.1,
+          "gamma": "scale",
+          "cv_rmse": 0.5251081172787077,
+          "cv_r2": 0.9028336534763369
+        },
+        {
+          "C": 1.0,
+          "epsilon": 0.1,
+          "gamma": "auto",
+          "cv_rmse": 0.5093422723190404,
+          "cv_r2": 0.9085833798533826
+        },
+        {
+          "C": 1.0,
+          "epsilon": 0.2,
+          "gamma": "scale",
+          "cv_rmse": 0.521263764014542,
+          "cv_r2": 0.9042504188842401
+        },
+        {
+          "C": 1.0,
+          "epsilon": 0.2,
+          "gamma": "auto",
+          "cv_rmse": 0.5089971985568675,
+          "cv_r2": 0.9087071967026684
+        },
+        {
+          "C": 10.0,
+          "epsilon": 0.1,
+          "gamma": "scale",
+          "cv_rmse": 0.5782915082443455,
+          "cv_r2": 0.8821672002054083
+        },
+        {
+          "C": 10.0,
+          "epsilon": 0.1,
+          "gamma": "auto",
+          "cv_rmse": 0.5177354851072402,
+          "cv_r2": 0.9055423743512722
+        },
+        {
+          "C": 10.0,
+          "epsilon": 0.2,
+          "gamma": "scale",
+          "cv_rmse": 0.5693298245349367,
+          "cv_r2": 0.8857888052702365
+        },
+        {
+          "C": 10.0,
+          "epsilon": 0.2,
+          "gamma": "auto",
+          "cv_rmse": 0.5148642996133496,
+          "cv_r2": 0.9065852775278769
+        }
+      ],
+      "training_time_sec": 9.0164,
+      "inference_time_sec": 230.8244,
+      "train_samples_used": 15000,
+      "subsample_note": "Trained on reproducible 15,000-sample subset (random_state=42) due to O(N^2)-O(N^3) RBF kernel complexity; evaluated on full 200,000-row test set."
+    }
+  },
+  "classification": {
+    "logistic_regression": {
+      "accuracy": 0.84031,
+      "macro_f1": 0.841852,
+      "weighted_f1": 0.841048,
+      "class_order": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.885484,
+          "recall": 0.869165,
+          "f1_score": 0.877248,
+          "support": 65762
+        },
+        "Medium": {
+          "precision": 0.75545,
+          "recall": 0.785958,
+          "f1_score": 0.770402,
+          "support": 68169
+        },
+        "High": {
+          "precision": 0.88839,
+          "recall": 0.867669,
+          "f1_score": 0.877907,
+          "support": 66069
+        }
+      },
+      "confusion_matrix": [
+        [
+          57158,
+          8602,
+          2
+        ],
+        [
+          7391,
+          53578,
+          7200
+        ],
+        [
+          1,
+          8742,
+          57326
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         Low     0.8855    0.8692    0.8772     65762\n      Medium     0.7554    0.7860    0.7704     68169\n        High     0.8884    0.8677    0.8779     66069\n\n    accuracy                         0.8403    200000\n   macro avg     0.8431    0.8409    0.8419    200000\nweighted avg     0.8421    0.8403    0.8410    200000\n",
+      "training_time_sec": 8.3139,
+      "inference_time_sec": 0.3395,
+      "train_samples_used": 800000
+    },
+    "logistic_regression_pca": {
+      "accuracy": 0.816705,
+      "macro_f1": 0.818751,
+      "weighted_f1": 0.817849,
+      "class_order": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.869894,
+          "recall": 0.846811,
+          "f1_score": 0.858197,
+          "support": 65762
+        },
+        "Medium": {
+          "precision": 0.719079,
+          "recall": 0.759216,
+          "f1_score": 0.738603,
+          "support": 68169
+        },
+        "High": {
+          "precision": 0.873283,
+          "recall": 0.846055,
+          "f1_score": 0.859454,
+          "support": 66069
+        }
+      },
+      "confusion_matrix": [
+        [
+          55688,
+          10061,
+          13
+        ],
+        [
+          8316,
+          51755,
+          8098
+        ],
+        [
+          13,
+          10158,
+          55898
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         Low     0.8699    0.8468    0.8582     65762\n      Medium     0.7191    0.7592    0.7386     68169\n        High     0.8733    0.8461    0.8595     66069\n\n    accuracy                         0.8167    200000\n   macro avg     0.8208    0.8174    0.8188    200000\nweighted avg     0.8196    0.8167    0.8178    200000\n",
+      "pca_n_components": 19,
+      "pca_explained_variance_ratio": 0.958522,
+      "training_time_sec": 7.4452,
+      "inference_time_sec": 0.3948,
+      "train_samples_used": 800000
+    },
+    "knn_classification": {
+      "accuracy": 0.796235,
+      "macro_f1": 0.797622,
+      "weighted_f1": 0.796573,
+      "class_order": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.843693,
+          "recall": 0.844834,
+          "f1_score": 0.844263,
+          "support": 65762
+        },
+        "Medium": {
+          "precision": 0.699634,
+          "recall": 0.709589,
+          "f1_score": 0.704577,
+          "support": 68169
+        },
+        "High": {
+          "precision": 0.8509,
+          "recall": 0.837261,
+          "f1_score": 0.844025,
+          "support": 66069
+        }
+      },
+      "confusion_matrix": [
+        [
+          55558,
+          10112,
+          92
+        ],
+        [
+          10196,
+          48372,
+          9601
+        ],
+        [
+          97,
+          10655,
+          55317
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         Low     0.8437    0.8448    0.8443     65762\n      Medium     0.6996    0.7096    0.7046     68169\n        High     0.8509    0.8373    0.8440     66069\n\n    accuracy                         0.7962    200000\n   macro avg     0.7981    0.7972    0.7976    200000\nweighted avg     0.7970    0.7962    0.7966    200000\n",
+      "selected_params": {
+        "n_neighbors": 21,
+        "weights": "distance"
+      },
+      "cv_results": [
+        {
+          "n_neighbors": 5,
+          "weights": "uniform",
+          "cv_macro_f1": 0.6834238511138458
+        },
+        {
+          "n_neighbors": 5,
+          "weights": "distance",
+          "cv_macro_f1": 0.7086553068797415
+        },
+        {
+          "n_neighbors": 11,
+          "weights": "uniform",
+          "cv_macro_f1": 0.764414660005383
+        },
+        {
+          "n_neighbors": 11,
+          "weights": "distance",
+          "cv_macro_f1": 0.7702352480195036
+        },
+        {
+          "n_neighbors": 15,
+          "weights": "uniform",
+          "cv_macro_f1": 0.780016781116526
+        },
+        {
+          "n_neighbors": 15,
+          "weights": "distance",
+          "cv_macro_f1": 0.7841771261493827
+        },
+        {
+          "n_neighbors": 21,
+          "weights": "uniform",
+          "cv_macro_f1": 0.7810128753560348
+        },
+        {
+          "n_neighbors": 21,
+          "weights": "distance",
+          "cv_macro_f1": 0.7863498886935824
+        }
+      ],
+      "training_time_sec": 0.1239,
+      "inference_time_sec": 2.2821,
+      "train_samples_used": 25000,
+      "subsample_note": "Trained on reproducible stratified 25,000-sample subset (random_state=42) for computational feasibility; evaluated on full 200,000-row test set."
+    },
+    "svm_classification": {
+      "accuracy": 0.837395,
+      "macro_f1": 0.839689,
+      "weighted_f1": 0.83892,
+      "class_order": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.889911,
+          "recall": 0.859463,
+          "f1_score": 0.874422,
+          "support": 65762
+        },
+        "Medium": {
+          "precision": 0.740421,
+          "recall": 0.805307,
+          "f1_score": 0.771502,
+          "support": 68169
+        },
+        "High": {
+          "precision": 0.899222,
+          "recall": 0.848537,
+          "f1_score": 0.873145,
+          "support": 66069
+        }
+      },
+      "confusion_matrix": [
+        [
+          56520,
+          9241,
+          1
+        ],
+        [
+          6990,
+          54897,
+          6282
+        ],
+        [
+          2,
+          10005,
+          56062
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         Low     0.8899    0.8595    0.8744     65762\n      Medium     0.7404    0.8053    0.7715     68169\n        High     0.8992    0.8485    0.8731     66069\n\n    accuracy                         0.8374    200000\n   macro avg     0.8432    0.8378    0.8397    200000\nweighted avg     0.8420    0.8374    0.8389    200000\n",
+      "selected_params": {
+        "kernel": "rbf",
+        "C": 0.5,
+        "gamma": "auto",
+        "probability": true
+      },
+      "cv_results": [
+        {
+          "C": 0.5,
+          "gamma": "scale",
+          "cv_macro_f1": 0.8386787278140772
+        },
+        {
+          "C": 0.5,
+          "gamma": "auto",
+          "cv_macro_f1": 0.841767422620359
+        },
+        {
+          "C": 1.0,
+          "gamma": "scale",
+          "cv_macro_f1": 0.8386303379090503
+        },
+        {
+          "C": 1.0,
+          "gamma": "auto",
+          "cv_macro_f1": 0.8410731571500659
+        },
+        {
+          "C": 5.0,
+          "gamma": "scale",
+          "cv_macro_f1": 0.8258074440539506
+        },
+        {
+          "C": 5.0,
+          "gamma": "auto",
+          "cv_macro_f1": 0.8397241619881729
+        }
+      ],
+      "training_time_sec": 32.5801,
+      "inference_time_sec": 152.645,
+      "train_samples_used": 15000,
+      "subsample_note": "Trained on reproducible stratified 15,000-sample subset (random_state=42) due to O(N^2)-O(N^3) kernel complexity; evaluated on full 200,000-row test set."
+    },
+    "gaussian_nb": {
+      "accuracy": 0.797005,
+      "macro_f1": 0.798006,
+      "weighted_f1": 0.796926,
+      "class_order": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.84411,
+          "recall": 0.84669,
+          "f1_score": 0.845398,
+          "support": 65762
+        },
+        "Medium": {
+          "precision": 0.703208,
+          "recall": 0.700949,
+          "f1_score": 0.702077,
+          "support": 68169
+        },
+        "High": {
+          "precision": 0.84643,
+          "recall": 0.84666,
+          "f1_score": 0.846545,
+          "support": 66069
+        }
+      },
+      "confusion_matrix": [
+        [
+          55680,
+          10057,
+          25
+        ],
+        [
+          10262,
+          47783,
+          10124
+        ],
+        [
+          21,
+          10110,
+          55938
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         Low     0.8441    0.8467    0.8454     65762\n      Medium     0.7032    0.7009    0.7021     68169\n        High     0.8464    0.8467    0.8465     66069\n\n    accuracy                         0.7970    200000\n   macro avg     0.7979    0.7981    0.7980    200000\nweighted avg     0.7969    0.7970    0.7969    200000\n",
+      "training_time_sec": 4.6948,
+      "inference_time_sec": 0.5188,
+      "train_samples_used": 800000
+    },
+    "decision_tree": {
+      "accuracy": 0.83453,
+      "macro_f1": 0.835781,
+      "weighted_f1": 0.834927,
+      "class_order": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.879861,
+          "recall": 0.864983,
+          "f1_score": 0.872358,
+          "support": 65762
+        },
+        "Medium": {
+          "precision": 0.75216,
+          "recall": 0.767651,
+          "f1_score": 0.759826,
+          "support": 68169
+        },
+        "High": {
+          "precision": 0.8771,
+          "recall": 0.873223,
+          "f1_score": 0.875157,
+          "support": 66069
+        }
+      },
+      "confusion_matrix": [
+        [
+          56883,
+          8870,
+          9
+        ],
+        [
+          7764,
+          52330,
+          8075
+        ],
+        [
+          3,
+          8373,
+          57693
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         Low     0.8799    0.8650    0.8724     65762\n      Medium     0.7522    0.7677    0.7598     68169\n        High     0.8771    0.8732    0.8752     66069\n\n    accuracy                         0.8345    200000\n   macro avg     0.8364    0.8353    0.8358    200000\nweighted avg     0.8354    0.8345    0.8349    200000\n",
+      "selected_params": {
+        "max_depth": 6,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1
+      },
+      "cv_results": [
+        {
+          "max_depth": 6,
+          "min_samples_split": 2,
+          "min_samples_leaf": 1,
+          "cv_macro_f1": 0.8355658292816996
+        },
+        {
+          "max_depth": 6,
+          "min_samples_split": 2,
+          "min_samples_leaf": 10,
+          "cv_macro_f1": 0.8355658292816996
+        },
+        {
+          "max_depth": 6,
+          "min_samples_split": 20,
+          "min_samples_leaf": 1,
+          "cv_macro_f1": 0.8355658292816996
+        },
+        {
+          "max_depth": 6,
+          "min_samples_split": 20,
+          "min_samples_leaf": 10,
+          "cv_macro_f1": 0.8355658292816996
+        },
+        {
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "min_samples_leaf": 1,
+          "cv_macro_f1": 0.8289369932816705
+        },
+        {
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "min_samples_leaf": 10,
+          "cv_macro_f1": 0.8296017328133195
+        },
+        {
+          "max_depth": 10,
+          "min_samples_split": 20,
+          "min_samples_leaf": 1,
+          "cv_macro_f1": 0.8286556062812725
+        },
+        {
+          "max_depth": 10,
+          "min_samples_split": 20,
+          "min_samples_leaf": 10,
+          "cv_macro_f1": 0.8296017328133195
+        },
+        {
+          "max_depth": 15,
+          "min_samples_split": 2,
+          "min_samples_leaf": 1,
+          "cv_macro_f1": 0.7986940997710089
+        },
+        {
+          "max_depth": 15,
+          "min_samples_split": 2,
+          "min_samples_leaf": 10,
+          "cv_macro_f1": 0.8095460737011774
+        },
+        {
+          "max_depth": 15,
+          "min_samples_split": 20,
+          "min_samples_leaf": 1,
+          "cv_macro_f1": 0.8061818286529996
+        },
+        {
+          "max_depth": 15,
+          "min_samples_split": 20,
+          "min_samples_leaf": 10,
+          "cv_macro_f1": 0.8095460737011774
+        },
+        {
+          "max_depth": null,
+          "min_samples_split": 2,
+          "min_samples_leaf": 1,
+          "cv_macro_f1": 0.7665356238445796
+        },
+        {
+          "max_depth": null,
+          "min_samples_split": 2,
+          "min_samples_leaf": 10,
+          "cv_macro_f1": 0.8056314271596374
+        },
+        {
+          "max_depth": null,
+          "min_samples_split": 20,
+          "min_samples_leaf": 1,
+          "cv_macro_f1": 0.7902855650158541
+        },
+        {
+          "max_depth": null,
+          "min_samples_split": 20,
+          "min_samples_leaf": 10,
+          "cv_macro_f1": 0.8056314271596374
+        }
+      ],
+      "training_time_sec": 10.7428,
+      "inference_time_sec": 0.3435,
+      "train_samples_used": 800000
+    }
+  },
+  "clustering": {
+    "n_clusters": 6,
+    "inertia": 4581265.7663,
+    "silhouette_score": 0.089439,
+    "silhouette_sample_size": 10000,
+    "cluster_sizes": {
+      "0": 165751,
+      "1": 165774,
+      "2": 167699,
+      "3": 166897,
+      "4": 167757,
+      "5": 166122
+    },
+    "training_time_sec": 8.2283,
+    "inference_time_sec": 1.5327,
+    "k_selection_sweep": [
+      {
+        "k": 2,
+        "inertia": 5833146.49,
+        "silhouette": 0.1065
+      },
+      {
+        "k": 3,
+        "inertia": 5376416.94,
+        "silhouette": 0.0944
+      },
+      {
+        "k": 4,
+        "inertia": 5012638.19,
+        "silhouette": 0.0959
+      },
+      {
+        "k": 5,
+        "inertia": 4783454.22,
+        "silhouette": 0.0871
+      },
+      {
+        "k": 6,
+        "inertia": 4581265.77,
+        "silhouette": 0.0894
+      },
+      {
+        "k": 7,
+        "inertia": 4453489.34,
+        "silhouette": 0.0797
+      },
+      {
+        "k": 8,
+        "inertia": 4333521.36,
+        "silhouette": 0.0733
+      },
+      {
+        "k": 9,
+        "inertia": 4280569.64,
+        "silhouette": 0.0714
+      },
+      {
+        "k": 10,
+        "inertia": 4228674.23,
+        "silhouette": 0.0691
+      }
+    ],
+    "cluster_profiles_summary": {
+      "0": {
+        "cluster_id": 0,
+        "population": 165751,
+        "population_pct": 16.58,
+        "mean_features": {
+          "Rainfall_mm": 406.192,
+          "Temperature_Celsius": 34.304,
+          "Days_to_Harvest": 127.962
+        },
+        "fertilizer_used_pct": 50.28,
+        "irrigation_used_pct": 50.0,
+        "top_crop": "Wheat",
+        "top_region": "South",
+        "top_soil_type": "Peaty",
+        "posthoc_mean_yield": 4.0722,
+        "posthoc_std_yield": 1.4118
+      },
+      "1": {
+        "cluster_id": 1,
+        "population": 165774,
+        "population_pct": 16.58,
+        "mean_features": {
+          "Rainfall_mm": 693.714,
+          "Temperature_Celsius": 20.722,
+          "Days_to_Harvest": 80.932
+        },
+        "fertilizer_used_pct": 49.81,
+        "irrigation_used_pct": 50.19,
+        "top_crop": "Soybean",
+        "top_region": "South",
+        "top_soil_type": "Loam",
+        "posthoc_mean_yield": 5.2319,
+        "posthoc_std_yield": 1.4141
+      },
+      "2": {
+        "cluster_id": 2,
+        "population": 167699,
+        "population_pct": 16.77,
+        "mean_features": {
+          "Rainfall_mm": 796.468,
+          "Temperature_Celsius": 24.434,
+          "Days_to_Harvest": 129.279
+        },
+        "fertilizer_used_pct": 49.74,
+        "irrigation_used_pct": 49.73,
+        "top_crop": "Maize",
+        "top_region": "North",
+        "top_soil_type": "Sandy",
+        "posthoc_mean_yield": 5.8153,
+        "posthoc_std_yield": 1.2643
+      },
+      "3": {
+        "cluster_id": 3,
+        "population": 166897,
+        "population_pct": 16.69,
+        "mean_features": {
+          "Rainfall_mm": 785.093,
+          "Temperature_Celsius": 34.319,
+          "Days_to_Harvest": 90.528
+        },
+        "fertilizer_used_pct": 50.13,
+        "irrigation_used_pct": 49.87,
+        "top_crop": "Barley",
+        "top_region": "West",
+        "top_soil_type": "Chalky",
+        "posthoc_mean_yield": 5.9603,
+        "posthoc_std_yield": 1.2661
+      },
+      "4": {
+        "cluster_id": 4,
+        "population": 167757,
+        "population_pct": 16.78,
+        "mean_features": {
+          "Rainfall_mm": 302.692,
+          "Temperature_Celsius": 30.536,
+          "Days_to_Harvest": 79.751
+        },
+        "fertilizer_used_pct": 50.06,
+        "irrigation_used_pct": 50.04,
+        "top_crop": "Barley",
+        "top_region": "North",
+        "top_soil_type": "Sandy",
+        "posthoc_mean_yield": 3.4753,
+        "posthoc_std_yield": 1.2669
+      },
+      "5": {
+        "cluster_id": 5,
+        "population": 166122,
+        "population_pct": 16.61,
+        "mean_features": {
+          "Rainfall_mm": 314.71,
+          "Temperature_Celsius": 20.684,
+          "Days_to_Harvest": 118.596
+        },
+        "fertilizer_used_pct": 49.94,
+        "irrigation_used_pct": 49.86,
+        "top_crop": "Maize",
+        "top_region": "East",
+        "top_soil_type": "Loam",
+        "posthoc_mean_yield": 3.3361,
+        "posthoc_std_yield": 1.2692
+      }
+    }
+  }
+}

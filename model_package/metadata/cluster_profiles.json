@@ -1,0 +1,111 @@
+{
+  "model_id": "kmeans",
+  "selected_k": 6,
+  "selection_method": "Elbow Method (primary) supported by Silhouette Score",
+  "inertia": 4581265.7663,
+  "silhouette_score": 0.089439,
+  "clusters": {
+    "0": {
+      "cluster_id": 0,
+      "population": 165751,
+      "population_pct": 16.58,
+      "mean_features": {
+        "Rainfall_mm": 406.192,
+        "Temperature_Celsius": 34.304,
+        "Days_to_Harvest": 127.962
+      },
+      "fertilizer_used_pct": 50.28,
+      "irrigation_used_pct": 50.0,
+      "top_crop": "Wheat",
+      "top_region": "South",
+      "top_soil_type": "Peaty",
+      "posthoc_mean_yield": 4.0722,
+      "posthoc_std_yield": 1.4118
+    },
+    "1": {
+      "cluster_id": 1,
+      "population": 165774,
+      "population_pct": 16.58,
+      "mean_features": {
+        "Rainfall_mm": 693.714,
+        "Temperature_Celsius": 20.722,
+        "Days_to_Harvest": 80.932
+      },
+      "fertilizer_used_pct": 49.81,
+      "irrigation_used_pct": 50.19,
+      "top_crop": "Soybean",
+      "top_region": "South",
+      "top_soil_type": "Loam",
+      "posthoc_mean_yield": 5.2319,
+      "posthoc_std_yield": 1.4141
+    },
+    "2": {
+      "cluster_id": 2,
+      "population": 167699,
+      "population_pct": 16.77,
+      "mean_features": {
+        "Rainfall_mm": 796.468,
+        "Temperature_Celsius": 24.434,
+        "Days_to_Harvest": 129.279
+      },
+      "fertilizer_used_pct": 49.74,
+      "irrigation_used_pct": 49.73,
+      "top_crop": "Maize",
+      "top_region": "North",
+      "top_soil_type": "Sandy",
+      "posthoc_mean_yield": 5.8153,
+      "posthoc_std_yield": 1.2643
+    },
+    "3": {
+      "cluster_id": 3,
+      "population": 166897,
+      "population_pct": 16.69,
+      "mean_features": {
+        "Rainfall_mm": 785.093,
+        "Temperature_Celsius": 34.319,
+        "Days_to_Harvest": 90.528
+      },
+      "fertilizer_used_pct": 50.13,
+      "irrigation_used_pct": 49.87,
+      "top_crop": "Barley",
+      "top_region": "West",
+      "top_soil_type": "Chalky",
+      "posthoc_mean_yield": 5.9603,
+      "posthoc_std_yield": 1.2661
+    },
+    "4": {
+      "cluster_id": 4,
+      "population": 167757,
+      "population_pct": 16.78,
+      "mean_features": {
+        "Rainfall_mm": 302.692,
+        "Temperature_Celsius": 30.536,
+        "Days_to_Harvest": 79.751
+      },
+      "fertilizer_used_pct": 50.06,
+      "irrigation_used_pct": 50.04,
+      "top_crop": "Barley",
+      "top_region": "North",
+      "top_soil_type": "Sandy",
+      "posthoc_mean_yield": 3.4753,
+      "posthoc_std_yield": 1.2669
+    },
+    "5": {
+      "cluster_id": 5,
+      "population": 166122,
+      "population_pct": 16.61,
+      "mean_features": {
+        "Rainfall_mm": 314.71,
+        "Temperature_Celsius": 20.684,
+        "Days_to_Harvest": 118.596
+      },
+      "fertilizer_used_pct": 49.94,
+      "irrigation_used_pct": 49.86,
+      "top_crop": "Maize",
+      "top_region": "East",
+      "top_soil_type": "Loam",
+      "posthoc_mean_yield": 3.3361,
+      "posthoc_std_yield": 1.2692
+    }
+  }
+}

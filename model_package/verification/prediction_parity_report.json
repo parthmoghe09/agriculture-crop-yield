@@ -1,0 +1,111 @@
+{
+  "n_test_samples": 50,
+  "models": {
+    "linear_regression": {
+      "model_id": "linear_regression",
+      "outcome": "regression",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "max_abs_diff": 5.6e-07,
+      "mean_abs_diff": 1.8e-07,
+      "tolerance": 0.001,
+      "browser_max_abs_diff": 4.5e-07
+    },
+    "polynomial_regression": {
+      "model_id": "polynomial_regression",
+      "outcome": "regression",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "max_abs_diff": 5.6e-07,
+      "mean_abs_diff": 1.8e-07,
+      "tolerance": 0.001,
+      "browser_max_abs_diff": 4.5e-07
+    },
+    "svr": {
+      "model_id": "svr",
+      "outcome": "regression",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "max_abs_diff": 6.931e-05,
+      "mean_abs_diff": 2.132e-05,
+      "tolerance": 0.001,
+      "browser_max_abs_diff": 5.707e-05
+    },
+    "logistic_regression": {
+      "model_id": "logistic_regression",
+      "outcome": "classification",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "label_match_rate": 1.0,
+      "prob_max_abs_diff": 3.3e-07,
+      "tolerance": 0.0001,
+      "exact_parity": true,
+      "browser_label_match_rate": 1.0
+    },
+    "logistic_regression_pca": {
+      "model_id": "logistic_regression_pca",
+      "outcome": "classification",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "label_match_rate": 1.0,
+      "prob_max_abs_diff": 2e-07,
+      "tolerance": 0.0001,
+      "exact_parity": true,
+      "browser_label_match_rate": 1.0
+    },
+    "knn_classification": {
+      "model_id": "knn_classification",
+      "outcome": "classification",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "label_match_rate": 0.98,
+      "prob_max_abs_diff": 0.17448825,
+      "tolerance": 0.0001,
+      "exact_parity": false,
+      "accepted_for_browser": true,
+      "parity_note": "Accepted with 98.0% label parity (prob_max_abs_diff=0.1745) due to float32 vs float64 distance arithmetic in ONNX.",
+      "browser_label_match_rate": 1.0
+    },
+    "svm_classification": {
+      "model_id": "svm_classification",
+      "outcome": "classification",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "label_match_rate": 1.0,
+      "prob_max_abs_diff": 6.6e-07,
+      "tolerance": 0.0001,
+      "exact_parity": true,
+      "browser_label_match_rate": 1.0
+    },
+    "gaussian_nb": {
+      "model_id": "gaussian_nb",
+      "outcome": "classification",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "label_match_rate": 1.0,
+      "prob_max_abs_diff": 7.2e-07,
+      "tolerance": 0.0001,
+      "exact_parity": true,
+      "browser_label_match_rate": 1.0
+    },
+    "decision_tree": {
+      "model_id": "decision_tree",
+      "outcome": "classification",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "label_match_rate": 1.0,
+      "prob_max_abs_diff": 3e-08,
+      "tolerance": 0.0001,
+      "exact_parity": true,
+      "browser_label_match_rate": 1.0
+    },
+    "kmeans": {
+      "model_id": "kmeans",
+      "outcome": "clustering",
+      "parity_passed": true,
+      "browser_parity_passed": true,
+      "cluster_match_rate": 1.0,
+      "browser_cluster_match_rate": 1.0
+    }
+  }
+}

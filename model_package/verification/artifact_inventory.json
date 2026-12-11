@@ -1,0 +1,168 @@
+{
+  "artifacts": [
+    {
+      "path": "model_package/examples/classification_input.json",
+      "size_bytes": 1517
+    },
+    {
+      "path": "model_package/examples/classification_output.json",
+      "size_bytes": 4960
+    },
+    {
+      "path": "model_package/examples/clustering_input.json",
+      "size_bytes": 1517
+    },
+    {
+      "path": "model_package/examples/clustering_output.json",
+      "size_bytes": 180
+    },
+    {
+      "path": "model_package/examples/regression_input.json",
+      "size_bytes": 1517
+    },
+    {
+      "path": "model_package/examples/regression_output.json",
+      "size_bytes": 782
+    },
+    {
+      "path": "model_package/integration/frontend_integration.md",
+      "size_bytes": 794
+    },
+    {
+      "path": "model_package/integration/inference_contract.md",
+      "size_bytes": 2125
+    },
+    {
+      "path": "model_package/integration/model_loading_examples.md",
+      "size_bytes": 971
+    },
+    {
+      "path": "model_package/metadata/classification_thresholds.json",
+      "size_bytes": 647
+    },
+    {
+      "path": "model_package/metadata/cluster_profiles.json",
+      "size_bytes": 3128
+    },
+    {
+      "path": "model_package/metadata/dataset_metadata.json",
+      "size_bytes": 4180
+    },
+    {
+      "path": "model_package/metadata/feature_schema.json",
+      "size_bytes": 2203
+    },
+    {
+      "path": "model_package/metadata/model_metrics.json",
+      "size_bytes": 22812
+    },
+    {
+      "path": "model_package/metadata/model_registry.json",
+      "size_bytes": 9522
+    },
+    {
+      "path": "model_package/metadata/model_versions.json",
+      "size_bytes": 247
+    },
+    {
+      "path": "model_package/metadata/output_schema.json",
+      "size_bytes": 818
+    },
+    {
+      "path": "model_package/models/classification/decision_tree.onnx",
+      "size_bytes": 8226
+    },
+    {
+      "path": "model_package/models/classification/gaussian_nb.onnx",
+      "size_bytes": 3705
+    },
+    {
+      "path": "model_package/models/classification/knn_classification.onnx",
+      "size_bytes": 2429864
+    },
+    {
+      "path": "model_package/models/classification/logistic_regression.onnx",
+      "size_bytes": 2506
+    },
+    {
+      "path": "model_package/models/classification/logistic_regression_pca.onnx",
+      "size_bytes": 4820
+    },
+    {
+      "path": "model_package/models/classification/svm_classification.onnx",
+      "size_bytes": 919633
+    },
+    {
+      "path": "model_package/models/clustering/kmeans.onnx",
+      "size_bytes": 2911
+    },
+    {
+      "path": "model_package/models/regression/linear_regression.onnx",
+      "size_bytes": 2032
+    },
+    {
+      "path": "model_package/models/regression/polynomial_regression.onnx",
+      "size_bytes": 2322
+    },
+    {
+      "path": "model_package/models/regression/svr.onnx",
+      "size_bytes": 1304313
+    },
+    {
+      "path": "model_package/python_reference/classification/decision_tree.joblib",
+      "size_bytes": 16924
+    },
+    {
+      "path": "model_package/python_reference/classification/gaussian_nb.joblib",
+      "size_bytes": 6746
+    },
+    {
+      "path": "model_package/python_reference/classification/knn_classification.joblib",
+      "size_bytes": 5005663
+    },
+    {
+      "path": "model_package/python_reference/classification/logistic_regression.joblib",
+      "size_bytes": 6314
+    },
+    {
+      "path": "model_package/python_reference/classification/logistic_regression_pca.joblib",
+      "size_bytes": 11978
+    },
+    {
+      "path": "model_package/python_reference/classification/svm_classification.joblib",
+      "size_bytes": 1615582
+    },
+    {
+      "path": "model_package/python_reference/clustering/kmeans.joblib",
+      "size_bytes": 4006626
+    },
+    {
+      "path": "model_package/python_reference/regression/linear_regression.joblib",
+      "size_bytes": 5666
+    },
+    {
+      "path": "model_package/python_reference/regression/polynomial_regression.joblib",
+      "size_bytes": 5922
+    },
+    {
+      "path": "model_package/python_reference/regression/svr.joblib",
+      "size_bytes": 2214687
+    },
+    {
+      "path": "model_package/verification/artifact_inventory.json",
+      "size_bytes": 4102
+    },
+    {
+      "path": "model_package/verification/browser_compatibility_report.json",
+      "size_bytes": 10440
+    },
+    {
+      "path": "model_package/verification/onnx_conversion_report.json",
+      "size_bytes": 21669
+    },
+    {
+      "path": "model_package/verification/prediction_parity_report.json",
+      "size_bytes": 3432
+    }
+  ]
+}

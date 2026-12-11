@@ -1,0 +1,994 @@
+{
+  "opset": 15,
+  "models": {
+    "linear_regression": {
+      "model_id": "linear_regression",
+      "outcome": "regression",
+      "python_reference": "python_reference\\regression\\linear_regression.joblib",
+      "onnx_path": "models\\regression\\linear_regression.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "variable",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "file_size_bytes": 2032
+    },
+    "polynomial_regression": {
+      "model_id": "polynomial_regression",
+      "outcome": "regression",
+      "python_reference": "python_reference\\regression\\polynomial_regression.joblib",
+      "onnx_path": "models\\regression\\polynomial_regression.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "variable",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "file_size_bytes": 2322
+    },
+    "svr": {
+      "model_id": "svr",
+      "outcome": "regression",
+      "python_reference": "python_reference\\regression\\svr.joblib",
+      "onnx_path": "models\\regression\\svr.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "variable",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "file_size_bytes": 1304313
+    },
+    "logistic_regression": {
+      "model_id": "logistic_regression",
+      "outcome": "classification",
+      "python_reference": "python_reference\\classification\\logistic_regression.joblib",
+      "onnx_path": "models\\classification\\logistic_regression.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "label",
+          "type": "tensor(string)",
+          "shape": [
+            null
+          ]
+        },
+        {
+          "name": "probabilities",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            3
+          ]
+        }
+      ],
+      "file_size_bytes": 2506
+    },
+    "logistic_regression_pca": {
+      "model_id": "logistic_regression_pca",
+      "outcome": "classification",
+      "python_reference": "python_reference\\classification\\logistic_regression_pca.joblib",
+      "onnx_path": "models\\classification\\logistic_regression_pca.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "label",
+          "type": "tensor(string)",
+          "shape": [
+            null
+          ]
+        },
+        {
+          "name": "probabilities",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            3
+          ]
+        }
+      ],
+      "file_size_bytes": 4820
+    },
+    "knn_classification": {
+      "model_id": "knn_classification",
+      "outcome": "classification",
+      "python_reference": "python_reference\\classification\\knn_classification.joblib",
+      "onnx_path": "models\\classification\\knn_classification.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "label",
+          "type": "tensor(string)",
+          "shape": [
+            null
+          ]
+        },
+        {
+          "name": "probabilities",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            3
+          ]
+        }
+      ],
+      "file_size_bytes": 2429864
+    },
+    "svm_classification": {
+      "model_id": "svm_classification",
+      "outcome": "classification",
+      "python_reference": "python_reference\\classification\\svm_classification.joblib",
+      "onnx_path": "models\\classification\\svm_classification.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "label",
+          "type": "tensor(string)",
+          "shape": [
+            null
+          ]
+        },
+        {
+          "name": "probabilities",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            3
+          ]
+        }
+      ],
+      "file_size_bytes": 919633
+    },
+    "gaussian_nb": {
+      "model_id": "gaussian_nb",
+      "outcome": "classification",
+      "python_reference": "python_reference\\classification\\gaussian_nb.joblib",
+      "onnx_path": "models\\classification\\gaussian_nb.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "label",
+          "type": "tensor(string)",
+          "shape": [
+            null
+          ]
+        },
+        {
+          "name": "probabilities",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            3
+          ]
+        }
+      ],
+      "file_size_bytes": 3705
+    },
+    "decision_tree": {
+      "model_id": "decision_tree",
+      "outcome": "classification",
+      "python_reference": "python_reference\\classification\\decision_tree.joblib",
+      "onnx_path": "models\\classification\\decision_tree.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "label",
+          "type": "tensor(string)",
+          "shape": [
+            null
+          ]
+        },
+        {
+          "name": "probabilities",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            3
+          ]
+        }
+      ],
+      "file_size_bytes": 8226
+    },
+    "kmeans": {
+      "model_id": "kmeans",
+      "outcome": "clustering",
+      "python_reference": "python_reference\\clustering\\kmeans.joblib",
+      "onnx_path": "models\\clustering\\kmeans.onnx",
+      "converted": true,
+      "ort_load_verified": true,
+      "error": null,
+      "inputs": [
+        {
+          "name": "Rainfall_mm",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Temperature_Celsius",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Days_to_Harvest",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Fertilizer_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Irrigation_Used",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Soil_Type",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Crop",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "tensor(string)",
+          "shape": [
+            null,
+            1
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "label",
+          "type": "tensor(int64)",
+          "shape": [
+            null
+          ]
+        },
+        {
+          "name": "scores",
+          "type": "tensor(float)",
+          "shape": [
+            null,
+            6
+          ]
+        }
+      ],
+      "file_size_bytes": 2911
+    }
+  }
+}

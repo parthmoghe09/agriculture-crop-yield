@@ -1,0 +1,10 @@
+{
+  "generated_at_utc": "2026-12-11T04:59:09.423556+00:00",
+  "package_version": "1.0.0",
+  "python_version": "3.10.8",
+  "scikit_learn": "1.7.2",
+  "skl2onnx": "1.21.0",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.23.2",
+  "onnx_opset": 15
+}

@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Test & tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / frontend tooling
+node_modules/
+
+# Large raw dataset CSV (1,000,000 rows, ~93 MB)
+data/raw/*.csv
+
+# Temporary files
+*.tmp
+*.log

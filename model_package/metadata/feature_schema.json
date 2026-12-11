@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "feature_order": [
+    "Rainfall_mm",
+    "Temperature_Celsius",
+    "Days_to_Harvest",
+    "Fertilizer_Used",
+    "Irrigation_Used",
+    "Region",
+    "Soil_Type",
+    "Crop",
+    "Weather_Condition"
+  ],
+  "features": {
+    "Rainfall_mm": {
+      "dtype": "float32",
+      "required": true,
+      "unit": "mm",
+      "observed_range": [
+        100.0,
+        1000.0
+      ]
+    },
+    "Temperature_Celsius": {
+      "dtype": "float32",
+      "required": true,
+      "unit": "Celsius",
+      "observed_range": [
+        15.0,
+        40.0
+      ]
+    },
+    "Days_to_Harvest": {
+      "dtype": "float32",
+      "required": true,
+      "unit": "days",
+      "observed_range": [
+        60.0,
+        149.0
+      ]
+    },
+    "Fertilizer_Used": {
+      "dtype": "float32 (0.0 or 1.0) / boolean",
+      "required": true,
+      "valid_values": [
+        false,
+        true
+      ]
+    },
+    "Irrigation_Used": {
+      "dtype": "float32 (0.0 or 1.0) / boolean",
+      "required": true,
+      "valid_values": [
+        false,
+        true
+      ]
+    },
+    "Region": {
+      "dtype": "string",
+      "required": true,
+      "valid_values": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ]
+    },
+    "Soil_Type": {
+      "dtype": "string",
+      "required": true,
+      "valid_values": [
+        "Chalky",
+        "Clay",
+        "Loam",
+        "Peaty",
+        "Sandy",
+        "Silt"
+      ]
+    },
+    "Crop": {
+      "dtype": "string",
+      "required": true,
+      "valid_values": [
+        "Barley",
+        "Cotton",
+        "Maize",
+        "Rice",
+        "Soybean",
+        "Wheat"
+      ]
+    },
+    "Weather_Condition": {
+      "dtype": "string",
+      "required": true,
+      "valid_values": [
+        "Cloudy",
+        "Rainy",
+        "Sunny"
+      ]
+    }
+  },
+  "missing_value_handling": "All 9 input features are required; missing or non-finite values are rejected by validation.",
+  "unseen_categorical_handling": "OneHotEncoder(handle_unknown='ignore') encodes unseen strings as zero vectors with a validation warning."
+}

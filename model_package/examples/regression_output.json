@@ -1,0 +1,41 @@
+{
+  "linear_regression": {
+    "model_id": "linear_regression",
+    "outcome": "regression",
+    "predictions": [
+      4.04794,
+      4.763869,
+      7.194731,
+      2.554694,
+      4.120185
+    ],
+    "unit": "tons_per_hectare",
+    "warnings": []
+  },
+  "polynomial_regression": {
+    "model_id": "polynomial_regression",
+    "outcome": "regression",
+    "predictions": [
+      4.04794,
+      4.763869,
+      7.194731,
+      2.554694,
+      4.120185
+    ],
+    "unit": "tons_per_hectare",
+    "warnings": []
+  },
+  "svr": {
+    "model_id": "svr",
+    "outcome": "regression",
+    "predictions": [
+      4.078765,
+      4.750277,
+      7.239241,
+      2.665972,
+      4.124586
+    ],
+    "unit": "tons_per_hectare",
+    "warnings": []
+  }
+}

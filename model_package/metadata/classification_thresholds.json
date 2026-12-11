@@ -1,0 +1,32 @@
+{
+  "method": "training_partition_percentiles",
+  "percentiles": {
+    "low_upper_percentile": 33,
+    "medium_upper_percentile": 67
+  },
+  "thresholds": {
+    "p33": 3.844046115875244,
+    "p67": 5.4551239013671875
+  },
+  "unit": "tons_per_hectare",
+  "class_order": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "rules": {
+    "Low": "yield <= 3.844046",
+    "Medium": "3.844046 < yield <= 5.455124",
+    "High": "yield > 5.455124"
+  },
+  "train_class_counts": {
+    "Low": 264000,
+    "Medium": 272001,
+    "High": 263999
+  },
+  "test_class_counts": {
+    "Low": 65762,
+    "Medium": 68169,
+    "High": 66069
+  }
+}

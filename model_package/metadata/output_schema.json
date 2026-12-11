@@ -1,0 +1,26 @@
+{
+  "regression": {
+    "predicted_yield": "float (tons_per_hectare)",
+    "unit": "tons_per_hectare",
+    "model_id": "string",
+    "metrics_context": "metadata/model_metrics.json#regression"
+  },
+  "classification": {
+    "predicted_category": "string ('Low' | 'Medium' | 'High')",
+    "class_order": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "probabilities": "map<string, float> (for Low, Medium, High)",
+    "model_id": "string",
+    "thresholds_ref": "metadata/classification_thresholds.json",
+    "metrics_context": "metadata/model_metrics.json#classification"
+  },
+  "clustering": {
+    "cluster_id": "int (0..K-1)",
+    "model_id": "kmeans",
+    "cluster_profile_ref": "metadata/cluster_profiles.json",
+    "metrics_context": "metadata/model_metrics.json#clustering"
+  }
+}

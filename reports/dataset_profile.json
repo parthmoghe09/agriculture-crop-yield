@@ -1,0 +1,191 @@
+{
+  "dataset_name": "agriculture_crop_yield.csv",
+  "rows": 1000000,
+  "columns": 10,
+  "column_names": [
+    "Region",
+    "Soil_Type",
+    "Crop",
+    "Rainfall_mm",
+    "Temperature_Celsius",
+    "Fertilizer_Used",
+    "Irrigation_Used",
+    "Weather_Condition",
+    "Days_to_Harvest",
+    "Yield_tons_per_hectare"
+  ],
+  "target_column": "Yield_tons_per_hectare",
+  "numerical_features": [
+    "Rainfall_mm",
+    "Temperature_Celsius",
+    "Days_to_Harvest"
+  ],
+  "boolean_features": [
+    "Fertilizer_Used",
+    "Irrigation_Used"
+  ],
+  "categorical_features": [
+    "Region",
+    "Soil_Type",
+    "Crop",
+    "Weather_Condition"
+  ],
+  "missing_values": {
+    "Region": 0,
+    "Soil_Type": 0,
+    "Crop": 0,
+    "Rainfall_mm": 0,
+    "Temperature_Celsius": 0,
+    "Fertilizer_Used": 0,
+    "Irrigation_Used": 0,
+    "Weather_Condition": 0,
+    "Days_to_Harvest": 0,
+    "Yield_tons_per_hectare": 0
+  },
+  "duplicate_rows": 0,
+  "negative_yield_count": 231,
+  "zero_yield_count": 0,
+  "near_zero_yield_count_abs_lt_0_5": 2155,
+  "numerical_stats": {
+    "Rainfall_mm": {
+      "dtype": "float64",
+      "min": 100.00089622522204,
+      "max": 999.998098221668,
+      "mean": 549.981900729363,
+      "std": 259.851320278233,
+      "median": 550.1240607910207,
+      "q25": 324.8910895373406,
+      "q75": 774.7385195293846,
+      "iqr_outlier_count": 0
+    },
+    "Temperature_Celsius": {
+      "dtype": "float64",
+      "min": 15.000034141430271,
+      "max": 39.99999662316004,
+      "mean": 27.504965199662127,
+      "std": 7.220607587681908,
+      "median": 27.50736543143337,
+      "q25": 21.25450238662936,
+      "q75": 33.753267332986496,
+      "iqr_outlier_count": 0
+    },
+    "Days_to_Harvest": {
+      "dtype": "int64",
+      "min": 60.0,
+      "max": 149.0,
+      "mean": 104.495025,
+      "std": 25.953412277174348,
+      "median": 104.0,
+      "q25": 82.0,
+      "q75": 127.0,
+      "iqr_outlier_count": 0
+    },
+    "Yield_tons_per_hectare": {
+      "dtype": "float64",
+      "min": -1.147613222534901,
+      "max": 9.963372228814649,
+      "mean": 4.649472487663021,
+      "std": 1.6965724511165066,
+      "median": 4.651808124284062,
+      "q25": 3.417637434469158,
+      "q75": 5.879200097141489,
+      "iqr_outlier_count": 84
+    }
+  },
+  "categorical_stats": {
+    "Region": {
+      "dtype": "object",
+      "n_unique": 4,
+      "values": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "counts": {
+        "North": 250173,
+        "West": 250074,
+        "South": 250054,
+        "East": 249699
+      }
+    },
+    "Soil_Type": {
+      "dtype": "object",
+      "n_unique": 6,
+      "values": [
+        "Chalky",
+        "Clay",
+        "Loam",
+        "Peaty",
+        "Sandy",
+        "Silt"
+      ],
+      "counts": {
+        "Sandy": 167119,
+        "Loam": 166795,
+        "Chalky": 166779,
+        "Silt": 166672,
+        "Clay": 166352,
+        "Peaty": 166283
+      }
+    },
+    "Crop": {
+      "dtype": "object",
+      "n_unique": 6,
+      "values": [
+        "Barley",
+        "Cotton",
+        "Maize",
+        "Rice",
+        "Soybean",
+        "Wheat"
+      ],
+      "counts": {
+        "Maize": 166824,
+        "Rice": 166792,
+        "Barley": 166777,
+        "Wheat": 166673,
+        "Cotton": 166585,
+        "Soybean": 166349
+      }
+    },
+    "Weather_Condition": {
+      "dtype": "object",
+      "n_unique": 3,
+      "values": [
+        "Cloudy",
+        "Rainy",
+        "Sunny"
+      ],
+      "counts": {
+        "Sunny": 333790,
+        "Rainy": 333561,
+        "Cloudy": 332649
+      }
+    },
+    "Fertilizer_Used": {
+      "dtype": "bool",
+      "n_unique": 2,
+      "values": [
+        false,
+        true
+      ],
+      "counts": {
+        "False": 500060,
+        "True": 499940
+      }
+    },
+    "Irrigation_Used": {
+      "dtype": "bool",
+      "n_unique": 2,
+      "values": [
+        false,
+        true
+      ],
+      "counts": {
+        "False": 500509,
+        "True": 499491
+      }
+    }
+  }
+}
